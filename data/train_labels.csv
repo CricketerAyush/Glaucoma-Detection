@@ -1,0 +1,750 @@
+dataset,image_path,label
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r3_N-7-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im078.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r3_G-14-R_left_half.png,1
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_034.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im024.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im240.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r1_Im025.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im004.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r3_G-12-L_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r3_N-47-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im178.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r2_Im376.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im248.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r2_Im339.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r3_N-22-R_left_half.png,0
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Training-20211018T055246Z-001)\Training\Images\NORMAL\drishtiGS_018.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r3_N-87-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r2_Im387.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r1_Im116.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im002.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im329.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im137.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im162.png,0
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_074.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r3_N-13-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im267.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im052.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im061.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im005.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im082.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r2_Im421.png,1
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Training-20211018T055246Z-001)\Training\Images\GLAUCOMA\drishtiGS_031.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im036.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r1_Im054.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-2-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r1_Im150.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r2_Im388.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r3_G-9-R_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im321.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r3_N-6-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r1_Im058.png,0
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Training-20211018T055246Z-001)\Training\Images\NORMAL\drishtiGS_035.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r2_Im358.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im042.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r1_Im151.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im006.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r1_Im095.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r1_Im019.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r3_N-82-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im198.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r1_Im059.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r2_Im321.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-7-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r1_Im162.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im294.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r1_Im040.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r1_Im122.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im163.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im128.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im029.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r1_Im024.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im036.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r3_N-91-L_left_half.png,0
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_048.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im022.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r2_Im347.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im050.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r3_S-26-R_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r2_Im449.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r2_Im442.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r2_Im315.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r3_N-11-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-76-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r3_N-24-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im023.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im056.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r3_G-16-R_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r2_Im318.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im070.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r1_Im115.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im224.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r2_Im442.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r3_N-21-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r2_Im329.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im042.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im324.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im076.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im152.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im028.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r2_Im433.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r2_Im418.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im332.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im006.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r1_Im012.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-37-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im058.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r2_Im348.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r2_Im266.png,1
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Training-20211018T055246Z-001)\Training\Images\GLAUCOMA\drishtiGS_081.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r3_S-6-R_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-36-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r3_G-17-L_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r3_S-21-R_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r2_Im455.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im082.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im096.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im162.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im287.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im050.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-70-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im194.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-61-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-69-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r3_N-28-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r1_Im027.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r3_G-30-L_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r2_Im277.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r2_Im373.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r3_G-6-L_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-11-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im040.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-53-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im188.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-22-R_left_half.png,0
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Training-20211018T055246Z-001)\Training\Images\NORMAL\drishtiGS_036.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im142.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im230.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r2_Im403.png,1
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Training-20211018T055246Z-001)\Training\Images\GLAUCOMA\drishtiGS_061.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im094.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r2_Im455.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im031.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im033.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r3_N-34-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r2_Im420.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r1_Im011.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r1_Im032.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r3_G-10-L_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im106.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r3_N-14-R_left_half.png,0
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_052.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im160.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r2_Im303.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im047.png,0
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Training-20211018T055246Z-001)\Training\Images\GLAUCOMA\drishtiGS_016.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r2_Im400.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im040.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r3_N-71-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im180.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im027.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r2_Im439.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r3_N-18-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im291.png,1
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Training-20211018T055246Z-001)\Training\Images\NORMAL\drishtiGS_090.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r1_Im107.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im074.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im108.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r3_G-33-R_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r3_S-21-R_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im180.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r3_G-35-R_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im001.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r3_G-25-L_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im087.png,0
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Training-20211018T055246Z-001)\Training\Images\GLAUCOMA\drishtiGS_032.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r3_G-30-L_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-50-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im232.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r1_Im129.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im086.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im086.png,0
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_067.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r2_Im451.png,1
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_039.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r2_Im270.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r3_S-32-L_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-28-R_left_half.png,0
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Training-20211018T055246Z-001)\Training\Images\GLAUCOMA\drishtiGS_063.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im025.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im108.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r3_S-31-L_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im100.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im214.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r2_Im373.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im028.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im090.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r3_N-32-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im022.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r2_Im407.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r3_N-86-R_left_half.png,0
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_005.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im339.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im092.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r1_Im136.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r3_G-13-R_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im004.png,0
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Training-20211018T055246Z-001)\Training\Images\NORMAL\drishtiGS_098.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-14-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r3_G-37-R_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im046.png,0
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_043.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im130.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im244.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r2_Im320.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r1_Im103.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im132.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-26-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im168.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im254.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im026.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r3_N-73-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im154.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im338.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-81-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r2_Im290.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im073.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im022.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-83-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im150.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r1_Im020.png,0
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Training-20211018T055246Z-001)\Training\Images\NORMAL\drishtiGS_047.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im161.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r3_N-80-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im268.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r2_Im404.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im232.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im068.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r2_Im392.png,1
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\normal\drishtiGS_072.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im263.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im080.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-75-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r2_Im391.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-33-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-29-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r3_N-81-L_left_half.png,0
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\normal\drishtiGS_093.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r2_Im398.png,1
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_053.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im214.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r2_Im414.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im016.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r3_N-40-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r2_Im421.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r2_Im443.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im080.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r3_S-14-R_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im216.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r3_N-49-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im234.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im098.png,0
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Training-20211018T055246Z-001)\Training\Images\GLAUCOMA\drishtiGS_069.png,1
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Training-20211018T055246Z-001)\Training\Images\GLAUCOMA\drishtiGS_022.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r2_Im369.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im136.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im003.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r3_N-61-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im196.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im290.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r3_G-17-L_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-30-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r2_Im400.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-34-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im001.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im248.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r3_S-20-L_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r3_S-25-L_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im110.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im012.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im084.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im116.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im228.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im156.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im052.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im012.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-80-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r3_S-19-R_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-66-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im084.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r3_G-13-R_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r3_G-39-L_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im023.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im252.png,0
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_021.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r2_Im330.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im269.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r3_N-75-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r3_N-68-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r2_Im422.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-90-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im228.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r3_G-23-R_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r1_Im117.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r1_Im146.png,0
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Training-20211018T055246Z-001)\Training\Images\NORMAL\drishtiGS_037.png,0
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\normal\drishtiGS_097.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-62-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r2_Im287.png,1
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\normal\drishtiGS_095.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im017.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im176.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-48-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im218.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r2_Im257.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r3_N-42-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im082.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r3_G-11-R_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r1_Im057.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im095.png,0
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Training-20211018T055246Z-001)\Training\Images\GLAUCOMA\drishtiGS_010.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r3_N-62-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im115.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im020.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im234.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im192.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im016.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r2_Im317.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im303.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r3_G-27-R_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r3_N-31-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im062.png,0
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Training-20211018T055246Z-001)\Training\Images\GLAUCOMA\drishtiGS_088.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r2_Im383.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-31-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im017.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r2_Im302.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im333.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r1_Im145.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im040.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im066.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im071.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r2_Im281.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im032.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r2_Im264.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r2_Im354.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r2_Im424.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-51-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im013.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im169.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im112.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r2_Im427.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r2_Im393.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r3_S-12-L_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im162.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im281.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im250.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r3_S-33-R_left_half.png,1
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_028.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r3_G-1-L_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im024.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r2_Im441.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im192.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im176.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-42-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im246.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r3_G-1-L_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im096.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-82-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r2_Im404.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im124.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im003.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im172.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im027.png,0
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_086.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r2_Im419.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r3_S-13-R_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im305.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-16-R_left_half.png,0
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Training-20211018T055246Z-001)\Training\Images\NORMAL\drishtiGS_033.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r3_G-12-L_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r1_Im069.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r1_Im161.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r2_Im369.png,1
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Training-20211018T055246Z-001)\Training\Images\GLAUCOMA\drishtiGS_012.png,1
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Training-20211018T055246Z-001)\Training\Images\GLAUCOMA\drishtiGS_038.png,1
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_027.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r2_Im398.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r2_Im433.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im154.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-4-R_left_half.png,0
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_030.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r3_N-5-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im025.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r2_Im331.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r2_Im391.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im190.png,0
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_073.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r2_Im289.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im126.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im158.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im007.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im210.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r2_Im354.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im292.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r2_Im406.png,1
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_059.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-59-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-73-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r1_Im135.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im092.png,0
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Training-20211018T055246Z-001)\Training\Images\GLAUCOMA\drishtiGS_080.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r1_Im052.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im129.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r1_Im153.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r1_Im120.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im144.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r1_Im121.png,1
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Training-20211018T055246Z-001)\Training\Images\GLAUCOMA\drishtiGS_044.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im010.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r2_Im293.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im246.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r3_S-25-L_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r2_Im355.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r3_N-35-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-52-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r2_Im432.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r3_S-10-R_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im072.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-6-R_left_half.png,0
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_070.png,1
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_003.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im002.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im025.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r3_N-54-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r3_G-35-R_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r1_Im121.png,1
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\normal\drishtiGS_100.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im090.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r3_S-32-L_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r3_N-3-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im166.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im011.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r3_N-92-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r3_N-88-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r3_N-4-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-17-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r3_N-63-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im226.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r3_S-2-L_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r2_Im384.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im165.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r2_Im365.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im070.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r2_Im351.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r2_Im407.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r2_Im439.png,1
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_029.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r3_N-12-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im026.png,0
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Training-20211018T055246Z-001)\Training\Images\GLAUCOMA\drishtiGS_066.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r3_N-2-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im015.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r1_Im072.png,0
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Training-20211018T055246Z-001)\Training\Images\GLAUCOMA\drishtiGS_058.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r3_S-29-R_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im018.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r3_N-65-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-9-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r2_Im288.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-25-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im236.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r2_Im414.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r1_Im063.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im343.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-5-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r2_Im358.png,1
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\normal\drishtiGS_091.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r2_Im355.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r2_Im390.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im244.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im028.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r2_Im389.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im059.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r3_G-29-R_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im057.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r2_Im454.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r2_Im429.png,1
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\normal\drishtiGS_085.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-54-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im018.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r3_S-6-R_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r1_Im118.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r1_Im050.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im044.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r1_Im026.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r2_Im401.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r3_S-26-R_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im007.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r3_G-18-R_left_half.png,1
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Training-20211018T055246Z-001)\Training\Images\GLAUCOMA\drishtiGS_051.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r1_Im132.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r1_Im130.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im156.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im020.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-35-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r3_N-23-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r3_G-39-L_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r2_Im428.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r1_Im142.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im041.png,0
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Training-20211018T055246Z-001)\Training\Images\GLAUCOMA\drishtiGS_004.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r2_Im388.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im074.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r3_N-53-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im159.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r2_Im344.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im320.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im046.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im014.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r1_Im156.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r1_Im023.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im212.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im315.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r3_S-14-R_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im120.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r2_Im384.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im166.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im132.png,0
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_055.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r3_G-31-R_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r3_N-52-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r3_S-18-L_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r2_Im377.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r3_G-38-L_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im264.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r1_Im120.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im106.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im011.png,0
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Training-20211018T055246Z-001)\Training\Images\NORMAL\drishtiGS_101.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im011.png,0
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_006.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im127.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-23-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im104.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im062.png,0
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Training-20211018T055246Z-001)\Training\Images\GLAUCOMA\drishtiGS_062.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r2_Im448.png,1
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_020.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r3_G-37-R_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im030.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r1_Im158.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r2_Im408.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r3_N-78-R_left_half.png,0
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Training-20211018T055246Z-001)\Training\Images\GLAUCOMA\drishtiGS_064.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-85-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im275.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r3_N-83-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-3-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r1_Im014.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im144.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im156.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im150.png,0
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_056.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r1_Im113.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r3_N-37-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-41-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im100.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im001.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r3_S-28-R_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-87-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im258.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-84-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r2_Im352.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-39-L_left_half.png,0
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Training-20211018T055246Z-001)\Training\Images\GLAUCOMA\drishtiGS_026.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r1_Im061.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im055.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r1_Im113.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im133.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-46-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im238.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-13-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im216.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im060.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r2_Im450.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r3_S-10-R_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r2_Im377.png,1
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\normal\drishtiGS_096.png,0
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Training-20211018T055246Z-001)\Training\Images\NORMAL\drishtiGS_057.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im062.png,0
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\normal\drishtiGS_013.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im153.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-68-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im212.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r3_G-25-L_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r2_Im362.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im037.png,0
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Training-20211018T055246Z-001)\Training\Images\NORMAL\drishtiGS_094.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-10-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r3_N-79-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im266.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im334.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r3_N-36-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r3_S-30-L_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im314.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r2_Im444.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r1_Im117.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r1_Im154.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r2_Im422.png,1
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_025.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r3_N-55-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r1_Im015.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im066.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r1_Im056.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im182.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r3_N-74-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r2_Im357.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r1_Im069.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r1_Im119.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r2_Im415.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im143.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r2_Im385.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im172.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r3_N-39-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im030.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im166.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im088.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r2_Im451.png,1
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_077.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r3_G-8-R_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r2_Im453.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r2_Im291.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r3_G-2-R_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-1-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r3_N-43-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r3_N-9-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im116.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-74-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r1_Im135.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im178.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r1_Im033.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r1_Im108.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im164.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r2_Im389.png,1
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_019.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r1_Im137.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im122.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im206.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im202.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im252.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im029.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im220.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im222.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-40-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r1_Im144.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im012.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im072.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im319.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r2_Im305.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-78-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im236.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im148.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im152.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im009.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r2_Im292.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r3_N-51-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r3_N-58-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r2_Im294.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im131.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im042.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im031.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im119.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r2_Im454.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r3_N-50-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r2_Im402.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im031.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r2_Im449.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r2_Im402.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r1_Im086.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r3_S-11-L_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-49-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im194.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r1_Im128.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im134.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r2_Im338.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r1_Im028.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r3_G-14-R_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r2_Im333.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im152.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im034.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r3_N-56-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r1_Im166.png,0
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_065.png,1
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\normal\drishtiGS_099.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r1_Im006.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r2_Im260.png,1
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_083.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im058.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r2_Im443.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r3_G-16-R_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r3_N-25-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-12-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r2_Im441.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im270.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r3_N-67-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-79-L_left_half.png,0
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_050.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r3_G-11-R_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r1_Im004.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r1_Im167.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r3_G-32-L_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im098.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r3_N-46-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r3_N-20-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r3_N-72-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im186.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im238.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-56-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r3_G-18-R_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im198.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r2_Im424.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r3_N-48-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im052.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-47-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r2_Im453.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im273.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r3_N-8-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r2_Im427.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im024.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im014.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im026.png,0
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Training-20211018T055246Z-001)\Training\Images\GLAUCOMA\drishtiGS_060.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im170.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im118.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im060.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r3_G-29-R_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im004.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im032.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im190.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r3_N-71-L_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im186.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r2_Im301.png,1
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_087.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\glaucoma\r3_S-19-R_left_half.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r2_Im351.png,1
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Training-20211018T055246Z-001)\Training\Images\NORMAL\drishtiGS_046.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r2_Im357.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im033.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im142.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r1_Im082.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im050.png,0
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Training-20211018T055246Z-001)\Training\Images\NORMAL\drishtiGS_089.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r3_N-64-R_left_half.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\normal\r2_Im208.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r2_Im445.png,1
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r2_Im124.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\training_set\glaucoma\r2_Im450.png,1
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\normal\drishtiGS_007.png,0
+RIM-ONE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\training_set\normal\r1_Im165.png,0

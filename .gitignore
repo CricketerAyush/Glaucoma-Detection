@@ -1,0 +1,20 @@
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Ignore data
+data/raw/*
+data/processed/*
+
+# Ignore model weights
+*.pth
+*.h5
+
+# VS Code settings
+.vscode/
+
+# Ignore environment files
+.env

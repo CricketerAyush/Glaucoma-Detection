@@ -1,0 +1,1312 @@
+dataset,image_path,label_name,split
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im566_g_ACRIMA.jpg,Glaucoma,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im196_ACRIMA.jpg,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0025.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im011.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0076.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0243.jpg,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r2_Im314.png,Glaucoma,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r3_G-9-R_left_half.png,Glaucoma,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im033.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0387.jpg,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im278_ACRIMA.jpg,Normal,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im131.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0381.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0343.bmp,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im169.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0210.jpg,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im202.png,Normal,test
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\normal\drishtiGS_093.png,Normal,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im487_g_ACRIMA.jpg,Glaucoma,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im252.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0355.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0104.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0114.jpg,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r2_Im407.png,Glaucoma,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r3_N-38-R_left_half.png,Normal,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r2_Im317.png,Glaucoma,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im165.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0051.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0030.bmp,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im344.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0256.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0337.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0228.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0218.bmp,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im168.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0222.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0079.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0036.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0180.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0105.bmp,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im554_g_ACRIMA.jpg,Glaucoma,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im325_g_ACRIMA.jpg,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0356.bmp,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r2_Im404.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0070.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0304.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0353.jpg,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r3_N-9-L_left_half.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0244.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0231.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0344.jpg,,test
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_001.png,Glaucoma,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im027.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0324.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0198.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0084.bmp,,test
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\normal\drishtiGS_085.png,Normal,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im485_g_ACRIMA.jpg,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0131.bmp,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r1_Im022.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0398.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im036.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0252.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0089.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im151.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0135.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0138.bmp,,test
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\normal\drishtiGS_009.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0143.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0376.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0187.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0271.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0240.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0109.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0102.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0108.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0321.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0216.bmp,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im001.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0223.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0055.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im136.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0186.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im264.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0280.bmp,,test
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_073.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0254.jpg,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im088_ACRIMA.jpg,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0143.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0279.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0320.bmp,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r3_N-58-R_left_half.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0215.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0323.jpg,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r3_N-17-L_left_half.png,Normal,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im279_ACRIMA.jpg,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0178.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0249.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0236.bmp,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im222_ACRIMA.jpg,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0320.jpg,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im245_ACRIMA.jpg,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0083.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0217.jpg,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im430_g_ACRIMA.jpg,Glaucoma,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im119.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0037.jpg,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r2_Im439.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0180.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0248.bmp,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im592_g_ACRIMA.jpg,Glaucoma,test
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_011.png,Glaucoma,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im138.png,Normal,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im277.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0193.bmp,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r2_Im356.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0294.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0205.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0112.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0329.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0075.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0172.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0050.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0078.jpg,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r2_Im391.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0249.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0384.bmp,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r1_Im130.png,Normal,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im093_ACRIMA.jpg,Normal,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im020_ACRIMA.jpg,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0132.bmp,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im458_g_ACRIMA.jpg,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0296.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0247.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0120.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0095.jpg,,test
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\normal\drishtiGS_097.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0076.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0257.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0009.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0227.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0261.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0136.bmp,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im243_ACRIMA.jpg,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0125.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0096.jpg,,test
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_023.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0181.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0388.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0230.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0098.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0146.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0311.bmp,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r3_N-34-R_left_half.png,Normal,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im602_g_ACRIMA.jpg,Glaucoma,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im028.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0221.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0227.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im028.png,Normal,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im062.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0228.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0014.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0313.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im273.png,Glaucoma,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im129.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0179.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0327.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0035.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im288.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0032.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0331.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0018.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0361.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0380.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0242.bmp,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im281_ACRIMA.jpg,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0317.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0354.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0020.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0272.bmp,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im029.png,Normal,test
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_083.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0349.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0242.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0091.jpg,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im248.png,Normal,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r3_G-34-L_left_half.png,Glaucoma,test
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\normal\drishtiGS_096.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0101.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im163.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0277.bmp,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im026.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0295.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0145.jpg,,test
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_019.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0012.jpg,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im164_ACRIMA.jpg,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0177.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0005.bmp,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im001.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0051.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0031.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0148.bmp,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im115.png,Normal,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im324_g_ACRIMA.jpg,Glaucoma,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r3_S-9-L_left_half.png,Glaucoma,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im149.png,Normal,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im059.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0007.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0222.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0272.jpg,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r1_Im072.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0384.jpg,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r3_N-84-R_left_half.png,Normal,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im032.png,Normal,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im143.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0187.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im330.png,Glaucoma,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im356_g_ACRIMA.jpg,Glaucoma,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im050.png,Normal,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im257.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0093.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0174.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0293.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0377.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0237.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0263.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0082.bmp,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im092_ACRIMA.jpg,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0068.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0365.jpg,,test
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\normal\drishtiGS_100.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0074.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0395.bmp,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im095_ACRIMA.jpg,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0001.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0236.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0400.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0311.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im317.png,Glaucoma,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im094.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0053.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r1_Im103.png,Glaucoma,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r1_Im113.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0301.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0117.jpg,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r3_G-13-R_left_half.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0028.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0015.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0073.jpg,,test
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_053.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0288.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0092.bmp,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r2_Im324.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0355.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0120.jpg,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im042.png,Normal,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im263.png,Glaucoma,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im008.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0211.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0376.bmp,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im024.png,Normal,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r2_Im351.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0147.bmp,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im016.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0189.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0363.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0023.bmp,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im432_g_ACRIMA.jpg,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0168.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0396.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0245.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0277.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0338.jpg,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im194_ACRIMA.jpg,Normal,test
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_077.png,Glaucoma,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im303.png,Glaucoma,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im598_g_ACRIMA.jpg,Glaucoma,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r2_Im393.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0149.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0165.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0130.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0107.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0364.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im294.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0310.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0348.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0157.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0147.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0165.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0060.bmp,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im024.png,Normal,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im314.png,Glaucoma,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im040.png,Normal,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r1_Im158.png,Glaucoma,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r3_S-11-L_left_half.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0173.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0129.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0209.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0345.jpg,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r3_N-18-R_left_half.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0208.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0110.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0017.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im260.png,Glaucoma,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im006.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0283.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0046.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im012.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0219.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0333.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0012.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0206.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0004.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0371.jpg,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im678_g_ACRIMA.jpg,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0238.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0379.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0267.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im057.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0023.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im108.png,Normal,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r1_Im128.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0142.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0217.bmp,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im063.png,Normal,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im164.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0284.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0182.jpg,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im289_ACRIMA.jpg,Normal,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im022_ACRIMA.jpg,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0173.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im014.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0302.bmp,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r3_N-59-L_left_half.png,Normal,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im025.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0183.jpg,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im652_g_ACRIMA.jpg,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0192.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0269.bmp,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im339.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0243.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0386.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0047.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0281.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0150.bmp,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im241_ACRIMA.jpg,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0364.bmp,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im242_ACRIMA.jpg,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0308.bmp,,test
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_065.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0059.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0107.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0215.bmp,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im275.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0191.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0218.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0251.bmp,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im642_g_ACRIMA.jpg,Glaucoma,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im338_g_ACRIMA.jpg,Glaucoma,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r1_Im142.png,Normal,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im162.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0251.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0075.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0273.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0278.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0373.jpg,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im354_g_ACRIMA.jpg,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0047.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0395.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0175.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0359.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0097.bmp,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r3_N-37-L_left_half.png,Normal,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im014.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0241.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0330.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0077.bmp,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im435_g_ACRIMA.jpg,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0393.bmp,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im689_g_ACRIMA.jpg,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0270.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0025.bmp,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im026.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0022.bmp,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im647_g_ACRIMA.jpg,Glaucoma,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im015_ACRIMA.jpg,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0024.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0291.jpg,,test
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_003.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0214.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im060.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0048.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im030.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0127.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0358.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0181.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0299.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0195.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0273.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0130.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0003.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0370.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0286.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0393.jpg,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im006.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0126.jpg,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r3_N-61-L_left_half.png,Normal,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r3_N-51-L_left_half.png,Normal,test
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_025.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0363.bmp,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im130.png,Normal,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im003.png,Normal,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im443_g_ACRIMA.jpg,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0058.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0041.bmp,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r2_Im445.png,Glaucoma,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r2_Im385.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0266.bmp,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im285_ACRIMA.jpg,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0176.bmp,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im322_g_ACRIMA.jpg,Glaucoma,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im585_g_ACRIMA.jpg,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0239.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0113.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0310.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0322.jpg,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im046.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0297.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0223.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im270.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0210.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0352.jpg,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im283_ACRIMA.jpg,Normal,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r2_Im319.png,Glaucoma,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im002.png,Normal,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im098.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0175.bmp,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im218.png,Normal,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r1_Im167.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0258.bmp,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r1_Im154.png,Normal,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im116.png,Normal,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r1_Im107.png,Normal,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im248_ACRIMA.jpg,Normal,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im268.png,Glaucoma,test
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_082.png,Glaucoma,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r2_Im347.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0094.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0346.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0081.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im145.png,Normal,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im089_ACRIMA.jpg,Normal,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im013.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0229.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im004.png,Normal,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im022.png,Normal,test
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_043.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0292.jpg,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r3_G-33-R_left_half.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0002.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0360.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0350.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0233.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0235.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0204.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0353.bmp,,test
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\normal\drishtiGS_095.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0156.jpg,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im206.png,Normal,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im082.png,Normal,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im324.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0029.bmp,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r2_Im442.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0159.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0041.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0171.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0265.bmp,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im303_ACRIMA.jpg,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0010.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im042.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0307.bmp,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im007.png,Normal,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r3_G-1-L_left_half.png,Glaucoma,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im132.png,Normal,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im553_g_ACRIMA.jpg,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0026.jpg,,test
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_028.png,Glaucoma,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im180.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0399.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0112.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0054.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0198.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0318.bmp,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r1_Im122.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0065.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0346.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0334.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0199.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0197.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im037.png,Normal,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r3_N-83-L_left_half.png,Normal,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im161_ACRIMA.jpg,Normal,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im005.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0375.bmp,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im054.png,Normal,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im266.png,Glaucoma,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r3_N-40-R_left_half.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0035.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0042.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0104.bmp,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r3_N-21-L_left_half.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0124.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im031.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0358.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0203.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0034.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0191.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0138.jpg,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r3_G-22-L_left_half.png,Glaucoma,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im010.png,Normal,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im484_g_ACRIMA.jpg,Glaucoma,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im239_ACRIMA.jpg,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0140.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im080.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0369.bmp,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im058.png,Normal,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r1_Im136.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0018.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0388.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0309.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0207.bmp,,test
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_070.png,Glaucoma,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im159.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0367.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r1_Im120.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0248.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0382.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0233.bmp,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im684_g_ACRIMA.jpg,Glaucoma,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im127.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0121.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0007.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im007.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0250.jpg,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im690_g_ACRIMA.jpg,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0128.jpg,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im674_g_ACRIMA.jpg,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0031.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0161.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0184.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im071.png,Normal,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r3_N-29-L_left_half.png,Normal,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im670_g_ACRIMA.jpg,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0016.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0094.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0278.jpg,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im142.png,Normal,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im301.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0258.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0082.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0183.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0348.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0167.bmp,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im085_ACRIMA.jpg,Normal,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im012.png,Normal,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im677_g_ACRIMA.jpg,Glaucoma,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r3_G-11-R_left_half.png,Glaucoma,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r2_Im415.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0090.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0088.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0356.jpg,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r3_N-6-R_left_half.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0069.jpg,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im480_g_ACRIMA.jpg,Glaucoma,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im087_ACRIMA.jpg,Normal,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im166.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0071.jpg,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r2_Im332.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0289.jpg,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im159_ACRIMA.jpg,Normal,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im688_g_ACRIMA.jpg,Glaucoma,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im198_ACRIMA.jpg,Normal,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im133.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0135.bmp,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im319.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0129.jpg,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r2_Im403.png,Glaucoma,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im338.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0055.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0290.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0148.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0179.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0098.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0367.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0060.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0328.bmp,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r3_N-49-L_left_half.png,Normal,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r2_Im334.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0336.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0362.bmp,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im293.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0268.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0264.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0072.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0008.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0226.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0162.jpg,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im021_ACRIMA.jpg,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0011.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0357.bmp,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im195_ACRIMA.jpg,Normal,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im031.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0244.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0122.jpg,,test
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_074.png,Glaucoma,test
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_079.png,Glaucoma,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r3_N-33-L_left_half.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0056.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0123.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im022.png,Normal,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im675_g_ACRIMA.jpg,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0072.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0170.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0337.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0391.bmp,,test
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_067.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0059.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im258.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0213.jpg,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im163_ACRIMA.jpg,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0189.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0052.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0394.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0316.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0302.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im332.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0195.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0089.bmp,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r3_G-23-R_left_half.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0062.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0200.jpg,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im250_ACRIMA.jpg,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0202.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0057.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im095.png,Normal,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im162.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0061.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0280.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0102.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0131.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0174.bmp,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r1_Im042.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0295.bmp,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r1_Im118.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0015.bmp,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im021.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0259.bmp,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im676_g_ACRIMA.jpg,Glaucoma,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im375_g_ACRIMA.jpg,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0209.jpg,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im687_g_ACRIMA.jpg,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0196.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0224.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0325.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0265.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0119.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0159.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0321.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0279.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0115.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0260.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0201.jpg,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im014_ACRIMA.jpg,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0261.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0008.jpg,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im618_g_ACRIMA.jpg,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0158.bmp,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im343.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0068.jpg,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im152.png,Normal,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r3_N-43-L_left_half.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0010.bmp,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im120.png,Normal,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im282_ACRIMA.jpg,Normal,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im287.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0100.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0063.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0362.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0383.bmp,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im291.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0021.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0157.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0283.bmp,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im032.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0349.jpg,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im692_g_ACRIMA.jpg,Glaucoma,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r2_Im277.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0182.bmp,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r2_Im416.png,Glaucoma,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im198.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0045.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0301.bmp,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im212.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0105.jpg,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im482_g_ACRIMA.jpg,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0347.jpg,,test
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_055.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0398.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0256.jpg,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r3_N-87-L_left_half.png,Normal,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im452_g_ACRIMA.jpg,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0039.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0057.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0066.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0399.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0262.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0116.bmp,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im481_g_ACRIMA.jpg,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0067.bmp,,test
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_086.png,Glaucoma,test
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_087.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0164.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0315.jpg,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im060.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0360.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0111.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0169.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0354.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0150.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0371.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0253.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0024.bmp,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im249_ACRIMA.jpg,Normal,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im137.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0326.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0152.bmp,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r1_Im144.png,Glaucoma,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im025.png,Normal,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im345_g_ACRIMA.jpg,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0006.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0002.jpg,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im459_g_ACRIMA.jpg,Glaucoma,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im200_ACRIMA.jpg,Normal,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im001.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0382.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0276.bmp,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im479_g_ACRIMA.jpg,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0359.bmp,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im281.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0335.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0063.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0071.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0246.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0271.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0234.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0306.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im023.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0137.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0375.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0389.jpg,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im433_g_ACRIMA.jpg,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0185.bmp,,test
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_059.png,Glaucoma,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im062.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0061.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0250.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0038.bmp,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im003.png,Normal,test
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_039.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0079.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0205.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0169.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0206.bmp,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im190.png,Normal,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im308_ACRIMA.jpg,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0387.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0219.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0019.jpg,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im284_ACRIMA.jpg,Normal,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im073.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0259.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im029.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0253.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0056.jpg,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im023.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0163.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0225.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0298.bmp,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im671_g_ACRIMA.jpg,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0014.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im087.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0383.jpg,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im686_g_ACRIMA.jpg,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0366.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im019.png,Normal,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im333.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0108.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0017.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0016.jpg,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r1_Im169.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0274.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0234.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0052.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0166.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0225.bmp,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r3_N-65-L_left_half.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0300.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0020.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0286.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0184.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0373.bmp,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im156.png,Normal,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im128.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0202.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0323.bmp,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im046.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0117.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0081.bmp,,test
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_005.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0332.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0166.bmp,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im214.png,Normal,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im280_ACRIMA.jpg,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0088.bmp,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im292_ACRIMA.jpg,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0149.bmp,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im640_g_ACRIMA.jpg,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0238.bmp,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im478_g_ACRIMA.jpg,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0306.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0241.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0316.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0252.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0136.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im041.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0194.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0168.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0274.jpg,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im483_g_ACRIMA.jpg,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0343.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im052.png,Normal,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r3_S-26-R_left_half.png,Glaucoma,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im305.png,Glaucoma,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r1_Im121.png,Glaucoma,test
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_050.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0111.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0133.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r1_Im117.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0124.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0085.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r1_Im069.png,Glaucoma,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r3_S-1-L_left_half.png,Glaucoma,test
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_054.png,Glaucoma,test
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\normal\drishtiGS_091.png,Normal,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im005.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0229.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0232.jpg,,test
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_029.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0312.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0053.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0203.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0322.bmp,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im160_ACRIMA.jpg,Normal,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im329.png,Glaucoma,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r2_Im408.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0049.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0122.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0282.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im011.png,Normal,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r3_N-46-R_left_half.png,Normal,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im292.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0293.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0137.bmp,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im166.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0303.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0013.jpg,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im323_g_ACRIMA.jpg,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0062.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0186.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0021.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0368.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0144.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0325.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im061.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0038.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im047.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0110.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0100.bmp,,test
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\normal\drishtiGS_007.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0397.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0269.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0086.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0350.bmp,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im015.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0284.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0309.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0220.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0240.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0192.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0297.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0196.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0033.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0221.jpg,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r2_Im454.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0292.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0307.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0064.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0042.bmp,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im672_g_ACRIMA.jpg,Glaucoma,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r1_Im115.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0044.jpg,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im208.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0231.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0093.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0160.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0155.jpg,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r3_G-35-R_left_half.png,Glaucoma,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im072.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0374.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0153.bmp,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im184.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0400.bmp,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im334.png,Glaucoma,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im269.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0140.bmp,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im277_ACRIMA.jpg,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0087.bmp,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im091_ACRIMA.jpg,Normal,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im020.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0078.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0357.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0216.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0146.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0123.bmp,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im023_ACRIMA.jpg,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0190.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0185.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0141.bmp,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im320.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0345.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0085.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0158.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0266.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0304.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im055.png,Normal,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r1_Im117.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0334.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im033.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0067.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0237.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0390.jpg,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im679_g_ACRIMA.jpg,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0389.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0054.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0281.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0390.bmp,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r1_Im135.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0005.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0341.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0327.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0308.jpg,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im016_ACRIMA.jpg,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0361.jpg,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im682_g_ACRIMA.jpg,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0046.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0073.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0036.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0339.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0396.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0312.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0287.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0080.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0176.jpg,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im594_g_ACRIMA.jpg,Glaucoma,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r2_Im402.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0317.bmp,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im197_ACRIMA.jpg,Normal,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im165_ACRIMA.jpg,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0090.bmp,,test
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_014.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0188.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0027.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0142.bmp,,test
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\normal\drishtiGS_072.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0372.bmp,,test
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_006.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0226.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0077.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0101.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0040.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0048.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0380.jpg,,test
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_021.png,Glaucoma,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im431_g_ACRIMA.jpg,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0095.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0161.bmp,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r2_Im453.png,Glaucoma,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im010.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0043.jpg,,test
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_020.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0232.bmp,,test
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_034.png,Glaucoma,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im199_ACRIMA.jpg,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0338.bmp,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im146.png,Normal,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r3_N-53-L_left_half.png,Normal,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r1_Im167.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0344.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0351.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0319.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0239.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0289.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0013.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0351.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im017.png,Normal,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r2_Im414.png,Glaucoma,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im251_ACRIMA.jpg,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0069.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0331.bmp,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im027.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0385.bmp,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r3_G-10-L_left_half.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0066.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0092.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0125.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0151.bmp,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im142.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0103.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0201.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0144.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0374.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0340.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im302.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0318.jpg,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im193_ACRIMA.jpg,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0214.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0026.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0378.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0213.bmp,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im015.png,Normal,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im009.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0128.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0314.jpg,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r3_N-32-R_left_half.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0029.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0267.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0118.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im155.png,Normal,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im107.png,Normal,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im240.png,Normal,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im090_ACRIMA.jpg,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0392.bmp,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r2_Im422.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0118.bmp,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im004.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0336.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0276.jpg,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r2_Im444.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0188.bmp,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im331.png,Glaucoma,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im318.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0155.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0134.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0340.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0275.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0230.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0300.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im154.png,Normal,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im033.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0040.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0177.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0211.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0133.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0190.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0291.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0335.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0377.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0097.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0087.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im056.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0285.bmp,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im267.png,Glaucoma,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im486_g_ACRIMA.jpg,Glaucoma,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im018.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0305.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im006.png,Normal,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im086.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0381.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0162.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0099.jpg,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im201_ACRIMA.jpg,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0003.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0263.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0341.bmp,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im673_g_ACRIMA.jpg,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0264.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0212.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0247.jpg,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im160.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0091.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0141.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0039.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0333.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0022.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0332.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im161.png,Normal,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im290.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0034.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0282.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0011.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0004.bmp,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r1_Im006.png,Normal,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r3_N-79-L_left_half.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0164.jpg,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r2_Im362.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0074.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0116.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0154.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0254.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0313.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0339.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0342.bmp,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im140.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0103.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0032.bmp,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im434_g_ACRIMA.jpg,Glaucoma,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im306_ACRIMA.jpg,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0044.bmp,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im691_g_ACRIMA.jpg,Glaucoma,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im003.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0033.bmp,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im289.png,Glaucoma,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im094_ACRIMA.jpg,Normal,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im013_ACRIMA.jpg,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0298.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0178.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0065.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0109.bmp,,test
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_048.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0246.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0319.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0235.bmp,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r3_G-30-L_left_half.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0086.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0245.bmp,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im244_ACRIMA.jpg,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0212.jpg,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im360_g_ACRIMA.jpg,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0369.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0113.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0296.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0154.jpg,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im247_ACRIMA.jpg,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0145.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0070.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0050.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0001.bmp,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im082.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0305.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0370.bmp,,test
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_071.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0132.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0204.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0096.bmp,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im683_g_ACRIMA.jpg,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0328.jpg,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r3_S-10-R_left_half.png,Glaucoma,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im326_g_ACRIMA.jpg,Glaucoma,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im096.png,Normal,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r3_N-55-L_left_half.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0170.bmp,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im287_ACRIMA.jpg,Normal,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im615_g_ACRIMA.jpg,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0139.jpg,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r3_S-21-R_left_half.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0160.jpg,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r3_N-81-L_left_half.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0119.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im020.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0315.bmp,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im025.png,Normal,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im157_ACRIMA.jpg,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0262.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0121.bmp,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im023.png,Normal,test
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\normal\drishtiGS_078.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0080.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0392.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0330.jpg,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r1_Im061.png,Normal,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im017_ACRIMA.jpg,Normal,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r2_Im450.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0043.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0064.bmp,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im034.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0156.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0152.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0378.bmp,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im464_g_ACRIMA.jpg,Glaucoma,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im685_g_ACRIMA.jpg,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0386.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0058.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0365.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0257.bmp,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r2_Im287.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0303.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0139.bmp,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im150.png,Normal,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im038.png,Normal,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im680_g_ACRIMA.jpg,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0115.jpg,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im018_ACRIMA.jpg,Normal,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r3_N-73-R_left_half.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0193.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0171.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0106.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0045.jpg,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im144.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0197.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0006.bmp,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im158_ACRIMA.jpg,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0106.jpg,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im630_g_ACRIMA.jpg,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0394.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im019.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0224.bmp,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r2_Im024.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0126.bmp,,test
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_027.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0372.jpg,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im027.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0027.jpg,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im019_ACRIMA.jpg,Normal,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im286_ACRIMA.jpg,Normal,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im150.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0194.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0379.bmp,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im015.png,Normal,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r2_Im401.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0084.jpg,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im002.png,Normal,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im162_ACRIMA.jpg,Normal,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im246_ACRIMA.jpg,Normal,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im226.png,Normal,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im086_ACRIMA.jpg,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0270.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0275.jpg,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im072.png,Normal,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im172.png,Normal,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im125.png,Normal,test
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\normal\drishtiGS_013.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0288.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0255.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0199.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0324.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0220.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0352.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0167.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0391.jpg,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r1_Im162.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0127.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0385.jpg,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im153.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0134.bmp,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im116.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0037.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0009.bmp,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r1_Im040.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0285.jpg,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im158.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0255.jpg,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\glaucoma\r2_Im441.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0368.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0326.jpg,,test
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\normal\drishtiGS_099.png,Normal,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\normal\r1_Im152.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0049.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0314.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0299.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0172.bmp,,test
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_056.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0294.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0260.bmp,,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im321.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0290.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0163.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0208.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0268.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0347.bmp,,test
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_052.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0151.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0207.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0019.bmp,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Glaucoma\Im575_g_ACRIMA.jpg,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0030.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0083.bmp,,test
+ACRIMA,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\ACRIMA\test\Normal\Im024_ACRIMA.jpg,Normal,test
+RIM-ONE Partitioned by Hospital,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_by_hospital\test_set\glaucoma\r2_Im315.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0397.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0200.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0329.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0342.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0153.jpg,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0099.bmp,,test
+RIM-ONE Partitioned Randomly,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\RIM-ONE\partitioned_randomly\test_set\normal\r2_Im080.png,Normal,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\images\T0028.jpg,,test
+DRISHTI-GS,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\DRISHTI-GS\Drishti (Test-20211018T060000Z-001)\Test\Images\glaucoma\drishtiGS_030.png,Glaucoma,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0114.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0366.bmp,,test
+REFUGE,C:\Users\ayush\OneDrive\Desktop\vscode\Glaucoma-Detection\glaucoma-project\data\raw\REFUGE\REFUGE2\test\mask\T0287.bmp,,test
